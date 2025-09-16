@@ -1,1 +1,1 @@
-Student Information System is a simple console-based application that manages student records, allowing users to - Add Students, Store student details like roll number, name, age, and marks.
+-
